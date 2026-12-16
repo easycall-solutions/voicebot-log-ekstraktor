@@ -1,0 +1,7 @@
+services:
+  logi:
+    build: .
+    image: logi-tenanta
+    network_mode: host # kontener korzysta z VPN hosta
+    volumes:
+      - .:/app
